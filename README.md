@@ -42,6 +42,14 @@ A full-stack web application designed to provide a centralized platform for crea
 * SQLite
 * SQLAlchemy ORM
 
+## App Preview
+<img width="1215" height="544" alt="landing-page" src="https://github.com/user-attachments/assets/9d4ebf35-e619-4683-945f-34c0c3156d86" />
+<img width="1352" height="561" alt="dashboard" src="https://github.com/user-attachments/assets/4cc477ff-5c44-4aaf-8cc0-5bbf4700f976" />
+<img width="1349" height="543" alt="session-page" src="https://github.com/user-attachments/assets/d8922d5c-7093-48d2-a465-38ea580bb4b8" />
+<img width="1328" height="558" alt="live-session" src="https://github.com/user-attachments/assets/ae80af3f-86d5-4552-942d-f898f4a75e80" />
+<img width="1352" height="540" alt="settings-page" src="https://github.com/user-attachments/assets/d89f114f-0878-4d8d-b8a3-4a09be9c6e1f" />
+<img width="1341" height="562" alt="dark-theme" src="https://github.com/user-attachments/assets/1f063f1c-d8b2-4a32-b71d-6f20f50e7cfe" />
+
 ## Project Structure
 
 ```text
