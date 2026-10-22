@@ -203,8 +203,6 @@ Media features such as camera, microphone, and screen sharing are handled separa
 
 ## Project Status
 
-**Development / Internship Project**
+**Development**
 
 The project is being developed as a full-stack solution with a React frontend and FastAPI backend, with the architecture designed to support future real-time and AI-powered functionality.
-
-This project is developed for educational and internship purposes.
